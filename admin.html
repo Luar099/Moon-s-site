@@ -7,26 +7,26 @@
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
   <style>
     :root {
-      --bg:      #050508;
-      --surface: #0D0D14;
-      --raised:  #13131E;
-      --panel:   #181820;
-      --border:  rgba(180,150,220,0.12);
-      --border-h:rgba(180,150,220,0.3);
-      --lilac:   #A882D4;
-      --lilac-d: #7B5EA7;
-      --moontext:#E8DEFF;
-      --dim:     rgba(232,222,255,0.42);
-      --gold:    #D4A96A;
-      --white:   #F5F5F5;
-      --danger:  #C95F6E;
+      --bg:      #08090B;
+      --surface: #111318;
+      --raised:  #181B22;
+      --panel:   #20242C;
+      --border:  rgba(255,255,255,0.09);
+      --border-h:rgba(255,255,255,0.22);
+      --lilac:   #C9A45C;
+      --lilac-d: #8C6A2F;
+      --moontext:#F4F1EA;
+      --dim:     rgba(244,241,234,0.52);
+      --gold:    #D6A84F;
+      --white:   #F7F3EA;
+      --danger:  #D15D5D;
       --success: #5BAD8A;
     }
     *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
     body{ font-family:'Inter',sans-serif; background:var(--bg); color:var(--moontext); min-height:100vh; }
 
     /* LOGIN */
-    #login-screen{ min-height:100vh;display:flex;align-items:center;justify-content:center;padding:2rem; background: radial-gradient(ellipse at 50% 0%, rgba(123,94,167,0.12) 0%, transparent 60%); }
+    #login-screen{ min-height:100vh;display:flex;align-items:center;justify-content:center;padding:2rem; background: radial-gradient(ellipse at 50% 0%, rgba(201,164,92,0.12) 0%, transparent 60%); }
     .login-box{ background:var(--surface);border:1px solid var(--border);padding:2.8rem;width:100%;max-width:380px; }
     .login-logo{ font-family:'Cormorant Garamond',serif;font-size:2.2rem;font-weight:300;color:var(--moontext);letter-spacing:0.22em;margin-bottom:0.2rem; }
     .login-sub{ color:var(--dim);font-size:0.75rem;letter-spacing:0.15em;text-transform:uppercase;margin-bottom:2.5rem;padding-bottom:1.5rem;border-bottom:1px solid var(--border); }
@@ -52,12 +52,12 @@
       font-family:'Inter',sans-serif;transition:all 0.18s;
       text-decoration:none;
     }
-    .nav-item:hover{color:var(--moontext);background:rgba(168,130,212,0.06);}
-    .nav-item.active{color:var(--lilac);background:rgba(168,130,212,0.1);}
+    .nav-item:hover{color:var(--moontext);background:rgba(201,164,92,0.08);}
+    .nav-item.active{color:var(--lilac);background:rgba(201,164,92,0.12);}
     .nav-item .ni{font-size:0.9rem;opacity:0.7;}
     .sidebar-footer{margin-top:auto;padding-top:1rem;border-top:1px solid var(--border);}
     .store-link{display:flex;align-items:center;gap:0.5rem;color:var(--dim);text-decoration:none;font-size:0.78rem;padding:0.5rem 0.6rem;border-radius:2px;transition:all 0.18s;}
-    .store-link:hover{color:var(--lilac);background:rgba(168,130,212,0.06);}
+    .store-link:hover{color:var(--lilac);background:rgba(201,164,92,0.08);}
 
     .main-content{flex:1;margin-left:220px;padding:2.2rem 2.5rem;}
     .page{display:none;}.page.active{display:block;}
@@ -99,7 +99,7 @@
       transition:border-color 0.2s;position:relative;
       display:flex;flex-direction:column;align-items:center;gap:0.6rem;
     }
-    .img-upload-area:hover,.img-upload-area.drag{border-color:var(--lilac);background:rgba(168,130,212,0.04);}
+    .img-upload-area:hover,.img-upload-area.drag{border-color:var(--lilac);background:rgba(201,164,92,0.06);}
     .img-upload-area input[type=file]{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%;}
     .upload-icon{font-size:1.6rem;opacity:0.35;}
     .upload-text{font-size:0.75rem;letter-spacing:0.08em;color:var(--dim);}
@@ -134,13 +134,13 @@
     .table-title{font-size:0.7rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--dim);}
     table{width:100%;border-collapse:collapse;}
     th{padding:0.7rem 1.2rem;text-align:left;font-size:0.62rem;letter-spacing:0.16em;text-transform:uppercase;color:var(--dim);border-bottom:1px solid var(--border);font-weight:500;}
-    td{padding:0.9rem 1.2rem;border-bottom:1px solid rgba(180,150,220,0.06);font-size:0.835rem;vertical-align:middle;}
+    td{padding:0.9rem 1.2rem;border-bottom:1px solid rgba(255,255,255,0.06);font-size:0.835rem;vertical-align:middle;}
     tr:last-child td{border-bottom:none;}
-    tr:hover td{background:rgba(168,130,212,0.025);}
+    tr:hover td{background:rgba(201,164,92,0.035);}
     .td-thumb{width:40px;height:50px;object-fit:cover;display:block;border:1px solid var(--border);}
     .td-thumb-placeholder{width:40px;height:50px;background:var(--raised);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:0.55rem;color:var(--dim);letter-spacing:0.06em;text-align:center;padding:2px;}
     .badge{font-size:0.62rem;padding:0.18rem 0.55rem;letter-spacing:0.08em;text-transform:uppercase;}
-    .badge-lilac{background:rgba(168,130,212,0.12);color:var(--lilac);}
+    .badge-lilac{background:rgba(201,164,92,0.14);color:var(--lilac);}
     .badge-gold{background:rgba(212,169,106,0.12);color:var(--gold);}
 
     /* TABS GRID */
@@ -188,9 +188,8 @@
         <input type="password" id="login-password" placeholder="••••••••" onkeydown="if(event.key==='Enter')doLogin()"/>
       </div>
       <button class="btn btn-primary" style="width:100%;justify-content:center;margin-top:0.4rem" onclick="doLogin()">Entrar</button>
-      <button class="btn btn-ghost" style="width:100%;justify-content:center" onclick="doLogin(true)">Modo Demo</button>
     </div>
-    <p style="margin-top:1.5rem;font-size:0.7rem;color:var(--dim);line-height:1.6">Configure Authentication no Firebase Console para login real com senha.</p>
+    <p style="margin-top:1.5rem;font-size:0.7rem;color:var(--dim);line-height:1.6">Use o login cadastrado no Firebase Authentication para acessar o painel.</p>
   </div>
 </div>
 
@@ -249,11 +248,11 @@
           <div class="form-grid">
             <div class="form-group">
               <label>Nome *</label>
-              <input type="text" id="p-name" placeholder="Ex: Vestido Lunar"/>
+              <input type="text" id="p-name" placeholder="Ex: Camiseta Oversize"/>
             </div>
             <div class="form-group">
               <label>Categoria</label>
-              <input type="text" id="p-category" placeholder="Ex: Vestidos"/>
+              <input type="text" id="p-category" placeholder="Ex: Camisetas, Moletons, Shorts"/>
             </div>
             <div class="form-group">
               <label>Preço (R$) *</label>
@@ -324,7 +323,7 @@
           <div class="form-grid">
             <div class="form-group">
               <label>Nome *</label>
-              <input type="text" id="tab-name" placeholder="Ex: Vestidos, Blusas..."/>
+              <input type="text" id="tab-name" placeholder="Ex: Camisetas, Moletons, Shorts, Blusas..."/>
             </div>
             <div class="form-group">
               <label>Descrição</label>
